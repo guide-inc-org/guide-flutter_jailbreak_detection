@@ -1,11 +1,11 @@
 name: flutter_jailbreak_detection
 description: Flutter jailbreak and root detection plugin. This plugin wraps Rootbeer for use on Android and DTTJailbreakDetection for use on iOS. 
-version: 1.8.0
+version: 1.8.0+1
 homepage: https://github.com/jeroentrappers/flutter_jailbreak_detection
 
 environment:
-  sdk: '>=2.12.0 <3.0.0'
-  flutter: ">=1.10.0"
+  sdk: '>=2.12.0 <4.0.0'
+  flutter: ">=3.44.0"
 
 dependencies:
   flutter:
@@ -18,4 +18,4 @@ flutter:
         package: appmire.be.flutterjailbreakdetection
         pluginClass: FlutterJailbreakDetectionPlugin
       ios:
-        pluginClass: FlutterJailbreakDetectionPlugin
+        pluginClass: SwiftFlutterJailbreakDetectionPlugin
