@@ -23,9 +23,13 @@
 **/doc/api/
 .dart_tool/
 .flutter-plugins
+.flutter-plugins-dependencies
 .packages
 .pub-cache/
 .pub/
+
+# Machine-specific, regenerated on every `flutter build`/`pod install`
+ios/Flutter/flutter_export_environment.sh
 build/
 
 # Android related
