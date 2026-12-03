@@ -14,7 +14,7 @@ Flutter jailbreak and root detection plugin
   s.source           = { :path => '.' }
   s.source_files = 'flutter_jailbreak_detection/Sources/flutter_jailbreak_detection/**/*'
   s.dependency 'Flutter'
-  s.dependency 'IOSSecuritySuite'
+  s.dependency 'IOSSecuritySuite', '2.2.0'
 
   s.ios.deployment_target = '15.0'
   s.swift_version = '5.0'
