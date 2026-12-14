@@ -35,8 +35,13 @@ android {
     defaultConfig {
         minSdkVersion 17
     }
+    // AGP 9 with Kotlin 2.3 fails the build when the Java and Kotlin JVM targets differ.
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
     kotlinOptions {
-        jvmTarget = '1.8'
+        jvmTarget = '17'
     }
 }
 
